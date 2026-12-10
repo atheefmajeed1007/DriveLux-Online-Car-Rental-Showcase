@@ -1,0 +1,715 @@
+/* 1. COMMON ellaa pages-kum poduvadhu */
+
+/* Ellaa images-um, adhoda box-ku mela perisa aagadhu (phone-la fit aaga) */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Page background (dark navy), text white, font, ulla gap */
+body {
+  background-color: #0b1220;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Periya headings gold color */
+h1 {
+  color: #d4a437;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 2. HEADER AND MENU ellaa pages-layum mela irukkum */
+
+/* Header: logo left-la, menu right-la, scroll pannaalum mela nikkum */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  position: sticky;
+  top: 0;
+  background-color: #0b1220;
+  padding: 10px 0;
+}
+
+/* Logo image size */
+.logo {
+  height: 50px;
+  width: auto;
+}
+
+/* Menu links: white, underline illa, gap */
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* Mouse mela vachaa menu link gold aagum */
+nav a:hover {
+  color: #d4a437;
+}
+
+/* Phone-la mattum theriyura ☰ button (computer-la maraiyum) */
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: #d4a437;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 3. BUTTONS (Home, Contact rendulayum use aagum) */
+
+/* Gold button (View Cars, Call Now) */
+.btn {
+  display: inline-block;
+  background-color: #d4a437;
+  color: #0b1220;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  
+}
+
+/* WhatsApp button */
+.btn-whatsapp {
+  background-color: #25d366;
+  color: #0b1220;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 4. HOME PAGE (index.html) */
+
+/* Hero banner image: full width, corners round */
+/* Hero text: nadula, white heading, "Luxury" gold */
+.hero h1 {
+  color: white;
+  font-size: 50px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.hero h1 span {
+  color: #d4a437;
+}
+
+.hero-sub {
+  color: #ced3da;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+/* "Why Choose DriveLux" section: mela gap, text nadula */
+.features {
+  margin-top: 70px;
+  text-align: center;
+}
+
+.features h2 {
+  color: #d4a437;
+  margin-bottom: 30px;
+}
+
+/* 3 cards pakkam pakkam */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Ovvoru card: dark navy box, gold border, mouse mela vachaa mela ezhumbum */
+.feature-card,
+.cta {
+  background-color: #16213a;
+  padding: 30px 20px;
+  border-radius: 12px;
+  border: 1px solid #d4a437;
+}
+
+/* Card-oda periya emoji icon */
+.feature-icon {
+  font-size: 50px;
+  margin-bottom: 12px;
+}
+
+.feature-card h3 {
+  color: #d4a437;
+  margin-bottom: 8px;
+}
+
+/* Featured Cars section */
+.featured {
+  margin-top: 70px;
+}
+
+.featured h2 {
+  color: #d4a437;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* "View All Cars button" */
+.featured-btn {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* How It Works section */
+.steps {
+  margin-top: 70px;
+  text-align: center;
+}
+
+.steps h2 {
+  color: #d4a437;
+  margin-bottom: 30px;
+}
+
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.step-card {
+  padding: 20px;
+}
+
+/* Gold vattam, ulla number */
+.step-number {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background-color: #d4a437;
+  color: #0b1220;
+  font-size: 26px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-card h3 {
+  color: white;
+  margin-bottom: 8px;
+}
+
+/* Ready to Hit the Road banner */
+
+.cta{
+margin-top: 20px;  
+margin-bottom: 50px;
+text-align: center;
+border: 1px solid gainsboro;
+}
+
+.cta h2 {
+  color: #d4a437;
+  margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*  5. CARS PAGE (cars.html) */
+
+/* Cars section: mela gap, "Our Cars" heading gold */
+#cars {
+  margin-top: 50px;
+}
+
+#cars h2,
+#about h2,
+#contact h2 {
+  color: #d4a437;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 40px;
+  
+}
+
+#cars h2::after,
+#about h2::after,
+#contact h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background-color: #d8cfb9;
+  border-radius: 2px;
+  margin: 12px auto 0;
+}
+
+/* Heading keezha irukkura chinna intro text */
+.section-intro {
+  color: white;
+  max-width: 1000px;
+  font-size: 23px;
+  font-family: "poppins";
+  text-align: justify;
+  margin-bottom: 24px;
+  line-height: 1.6;
+  
+}
+
+/* Filter buttons row (All, Hatchback, Sedan, SUV, Van) */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid #d4a437;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Mouse mela vachaa illa click panna (active) button gold aagum */
+.filter-btn:hover,
+.filter-btn.active {
+  background: #d4a437;
+  color: #0b1220;
+}
+
+/* Car cards grid: 3 columns (6 cars = 3 mela, 3 keezha) */
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Ovvoru car card: dark navy box, corners round */
+.car-card {
+  background-color: #16213a;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.car-card img {
+  width: 100%;
+}
+
+/* Card-kulla text-oda gap */
+.car-info {
+  padding: 16px;
+}
+
+/* Car peru: outline pill (gold border) */
+.car-name {
+  text-align: center;
+  background: transparent;
+  color: white;
+  border: 1px solid #d4a437;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+/* Day price: gold pill, white border */
+.price {
+  font-weight: bold;
+  margin-top: 8px;
+  text-align: center;
+  background-color: #d4a437;
+  color: #0b1220;
+  border: 2px solid white;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+/* Week and month price: gold pill */
+.price-extra {
+  font-weight: bold;
+  margin-top: 8px;
+  text-align: center;
+  background-color: #d4a437;
+  color: #0b1220;
+  border: 1px solid #d4a437;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+/* Card-kulla Call and WhatsApp: rendu-um equal width */
+.card-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.card-buttons .btn {
+  margin-top: 0;
+  padding: 12px;
+  text-align: center;
+}
+
+/* Call button: outline, WhatsApp: solid green, rendukum same border size */
+.card-buttons .btn:first-child {
+  background-color: transparent;
+  color: #d4a437;
+  border: 2px solid #d4a437;
+}
+
+.card-buttons .btn-whatsapp {
+  border: 2px solid #25d366;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 6. ABOUT PAGE (about.html) */
+
+#about {
+  margin-top: 50px;
+}
+
+#about h2 {
+  color: #d4a437;
+  margin-bottom: 20px;
+}
+
+/* About images and Contact images: rendu images pakkam pakkam */
+.about-images{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.about-images img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Images-ku keezha irukkura text */
+.about-text {
+  margin-top: 24px;
+}
+
+/* Numbers cards: 3 pakkam pakkam */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 50px;
+  text-align: center;
+}
+
+.stat {
+  background-color: #16213a;
+  border: 1px solid rgba(212, 164, 55, 0.3);
+  border-radius: 12px;
+  padding: 30px 20px;
+}
+
+/* Periya gold number */
+.stat h3 {
+  color: #d4a437;
+  font-size: 40px;
+  margin-bottom: 6px;
+}
+
+/* Image left, text right */
+.about-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.about-layout .about-text {
+  margin-top: 0;
+}
+
+.about-text h3 {
+  color: #d4a437;
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.about-text p {
+  line-height: 1.7;
+  color: #dfe4ec;
+}
+
+/* Gold tick bullets */
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 8px;
+}
+
+.check-list li {
+  position: relative;
+  padding: 8px 0 8px 32px;
+}
+
+.check-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #d4a437;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 7. CONTACT PAGE (contact.html) */
+
+#contact {
+  margin-top: 50px;
+}
+
+#contact h2 {
+  color: #d4a437;
+  margin-bottom: 20px;
+}
+
+/* Info cards left, image right */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.contact-photo {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Ovvoru info card: icon + text pakkam pakkam */
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: #16213a;
+  border: 1px solid rgba(212, 164, 55, 0.3);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+}
+
+.info-icon {
+  font-size: 30px;
+}
+
+.info-card h3 {
+  color: #d4a437;
+  font-size: 18px;
+  margin: 0 0 4px;
+}
+
+.info-card p {
+  margin: 0;
+  color: #dfe4ec;
+}
+
+
+
+/* =====================================================
+   8. FOOTER (ellaa pages-layum keezha irukkum)
+   ===================================================== */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #d4a437;
+  margin-top: 20px;
+  color: #9aa4b2;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 9. PHONE AND TABLET (screen chinna-a irundha) */
+
+/* Tablet (900px-ku chinna): cars 2 columns */
+@media (max-width: 900px) {
+  .car-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Phone (700px-ku chinna): ☰ menu, ellaa grids 1 column */
+@media (max-width: 700px) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  nav.open {
+    display: block;
+  }
+
+  nav a {
+    display: block;
+    margin: 0;
+    padding: 10px 0;
+  }
+
+  .feature-grid,
+  .step-grid,
+  .stats,
+  .about-layout,
+  .contact-layout,
+  .about-images,
+  .contact-img,
+  .contact-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Small phone (560px-ku chinna): cars 1 column */
+@media (max-width: 560px) {
+  .car-grid {
+    grid-template-columns: 1fr;
+  }
+}
